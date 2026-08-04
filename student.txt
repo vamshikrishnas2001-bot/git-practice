@@ -2,3 +2,4 @@ Name: Vamshi Krishna
 Age: 26
 City: Bangalore
 Phone: 9876543210
+Email: vamshi@gmail.com
